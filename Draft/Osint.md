@@ -270,6 +270,8 @@
         * Cr3dOv3r simply you give it an email then it does two simple jobs (but useful): Search for public leaks for the email and if it any, it returns with all available details about the leak (Using hacked-emails site API). Now you give it this email's old or leaked password then it checks this credentials against 16 websites (ex: facebook, twitter, google...) then it tells you if login successful in any website!
     * [Infoga](https://github.com/m4ll0k/Infoga)
         * Infoga is a tool gathering email accounts informations (ip,hostname,country,...) from different public source (search engines, pgp key servers and shodan) and check if emails was leaked using haveibeenpwned.com API. Is a really simple tool, but very effective for the early stages of a penetration test or just to know the visibility of your company in the Internet.
+    * [Have I Been Ransomed?](https://haveibeenransom.com)
+        * Search emails, phone numbers or company names in data leaked by ransomware gangs, stealers and data breaches.
 
 ### <a id="ref-osint-18"></a>Facial Mapping Data
 

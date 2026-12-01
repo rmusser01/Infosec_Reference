@@ -53,6 +53,8 @@
 ## <a id="ref-darknets-8"></a>Tools
 
 * [Tor Search engine.](https://ahmia.fi/search/)
+* [Breach House](https://breach.house)
+    * Search ransomware and breach posts from leak sites, with the source and discovery date of each post.
 
 <!-- Legacy destinations for resource-free topics recorded in docs/maintenance-backlog.md. -->
 <a id="ref-darknets-9"></a><a id="wikis"></a>

@@ -242,6 +242,8 @@
     * Domain name permutation engine for detecting typo squatting, phishing and corporate espionage
 * [typofinder](https://github.com/nccgroup/typofinder)
     * Typofinder for domain typo discovery
+* [Orbit Security](https://github.com/CmfH009/Orbit-Security)
+    * Open-source passive DNS, DMARC/SPF, TLS/CT shadow cert, and 52-provider dangling CNAME subdomain takeover auditor (Python CLI and zero-backend browser DoH scanner)
 
 ### <a id="ref-osint-16"></a>Domain Recon
 

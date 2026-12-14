@@ -290,6 +290,8 @@
 * **Tools**
     * [Intrigue-core](https://github.com/intrigueio/intrigue-core)
         * Intrigue-core is a framework for automated attack surface discovery. 
+    * [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/)
+        * Free passive DNS and email security posture checker inspecting DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT records without signup.
 
 ------------------------------------------------------------------------------------------------------------------------------
 

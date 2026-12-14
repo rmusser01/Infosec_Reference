@@ -340,6 +340,8 @@
         * LibScout is a light-weight and effective static analysis tool to detect third-party libraries in Android/Java apps. The detection is resilient against common bytecode obfuscation techniques such as identifier renaming or code-based obfuscations such as reflection-based API hiding or control-flow randomization. Further, LibScout is capable of pinpointing exact library versions including versions that contain severe bugs or security issues.
     * [third-party-lib-analyzer](https://github.com/jtmelton/third-party-lib-analyzer)
         * A tool for analyzing third party libraries and how they connect to user classes. TPLA constructs a graph database of all dependencies, user classes, and relationships between all classes. It also allows some built in queries to be executed with reports generated based on the results.
+            * [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit)
+            *         * Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
 
 ### <a id="ref-appsec-21"></a><a id="threatm" name="threatm"></a>Threat Modeling
 

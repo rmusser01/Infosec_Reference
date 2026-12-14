@@ -343,8 +343,6 @@
     * [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit)
         * Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
 
-
-
 ### <a id="ref-appsec-21"></a><a id="threatm" name="threatm"></a>Threat Modeling
 
 * See [Threat Modeling](./threatmodel.md)

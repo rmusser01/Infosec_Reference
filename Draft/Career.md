@@ -260,6 +260,8 @@
 
 * See 'Salary Negotiations' under interviewing
 * [H1B Salary Database - h1bdata.info](https://h1bdata.info/index.php)
+* [Cybersecurity Salary Report - CyberJobs.cc](https://cyberjobs.cc/cybersecurity-salary-report?utm_source=infosec-reference&utm_medium=github&utm_campaign=sources-dec16)
+    * What security roles pay, by specialty, built from the salary ranges employers state in their own open postings (about 1,550 stated ranges from roughly 390 employers) instead of a survey, and recalculated every few hours.
 * [Compensation in 2019 New Grad Tech Offers - Jon Luca](https://blog.jonlu.ca/posts/tech-offers)
 * [How to Calculate and Communicate Your Desired Total Compensation - Danile Miessler](https://danielmiessler.com/blog/how-to-calculate-and-communicate-your-desired-compensation/)
 * [Equifax Could Be Selling Your Salary History. Here’s How To Protect It(2017 - Joel Winston)](https://www.fastcompany.com/40508924/equifax-could-be-selling-your-salary-history-heres-how-to-protect-it)

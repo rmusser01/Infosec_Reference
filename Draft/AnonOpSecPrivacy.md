@@ -247,6 +247,8 @@
     * This is a step-by-step guide to configuring and managing a domain, remote server and hosted services, such as VPN, a private and obfuscated Tor bridge, and encrypted chat, using the Debian GNU/Linux operating system and other free software.
 * [Anonymous’s Guide to OpSec](http://www.covert.io/research-papers/security/Anonymous%20Hacking%20Group%20--%20OpNewblood-Super-Secret-Security-Handbook.pdf)
 * [Extreme Privacy: What it takes to disappear in America; Personal Data Removal Workbook & Credit Freeze Guide(Nov2019)](https://inteltechniques.com/data/workbook.pdf)
+* [Fuck Data Brokers](https://databrokers.dev/) ([source](https://github.com/gary23w/f-ck_data_brokers))
+    * Free, MIT-licensed local Python tool that prepares and optionally sends data-broker opt-out and deletion requests through your own mailbox. It does not search broker sites or prove deletion; review recipients and fields, then verify outcomes.
 
 ### <a id="ref-privacy-14"></a>Steganography
 

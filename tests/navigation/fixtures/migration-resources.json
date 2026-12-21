@@ -16744,7 +16744,7 @@
     ]
   },
   "Draft/AnonOpSecPrivacy.md": {
-    "rawExternalSha256": "7648292128a2c1f94d1e9a78a0d6a51c6d7c3bff7b20756426804e18fbf11ea9",
+    "rawExternalSha256": "a07cd3fd519bc172863828002d89563cae739aca1457e68c07e5b937d2e29b91",
     "parsedExternal": [
       "https://www.eff.org/sls",
       "https://en.wikipedia.org/wiki/Anonymity",
@@ -16821,6 +16821,8 @@
       "https://github.com/drduh/Debian-Privacy-Server-Guide",
       "http://www.covert.io/research-papers/security/Anonymous%20Hacking%20Group%20--%20OpNewblood-Super-Secret-Security-Handbook.pdf",
       "https://inteltechniques.com/data/workbook.pdf",
+      "https://databrokers.dev/",
+      "https://github.com/gary23w/f-ck_data_brokers",
       "http://www.irongeek.com/i.php?page=videos/bsideslasvegas2015/gt01-when-steganography-stops-being-cool-david-sancho",
       "https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections",
       "https://en.wikipedia.org/wiki/Tor_(anonymity_network)",

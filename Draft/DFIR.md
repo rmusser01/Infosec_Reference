@@ -467,6 +467,8 @@ Related: [Active Directory](Active_Directory.md), [Forensics & Incident Response
 * [Python Parser to Recover Deleted SQLite Database Data - az4n6](https://az4n6.blogspot.com/2013/11/python-parser-to-recover-deleted-sqlite.html))
 * [SQLite-Parser](https://github.com/mdegrazia/SQLite-Deleted-Records-Parser)
   * Script to recover deleted entries in an SQLite database
+* [agentir](https://github.com/h4-labs/agentir)
+  * Pure-Go offline DFIR collector and read-only SQLite3/WAL/freelist/rollback-journal carver for 16 AI coding agent ecosystems with deterministic secret redaction.
 
 ### <a id="ref-dfir-316-training"></a>Training
 

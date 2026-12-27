@@ -22,7 +22,7 @@
     "github-slugger": "2.0.0",
     "ipaddr.js": "2.5.0",
     "mdast-util-to-string": "4.0.0",
-    "parse5": "8.0.1",
+    "parse5": "8.1.1",
     "remark-gfm": "4.0.1",
     "remark-parse": "11.0.0",
     "unified": "11.0.5"

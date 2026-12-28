@@ -33,6 +33,8 @@
 
 * PicoCTF
 * CSAW
+* [Exorvio](https://exorvio.com/)
+    * Free, browser-only beginner CTF practice: short challenges grouped by topic (encodings, classical crypto, web basics, forensics, OSINT), an explainer per topic and a daily challenge.
 
 ### <a id="ref-ctf-5"></a><a id="archives" name="archives"></a>Challenge Archives
 
